@@ -40,3 +40,10 @@ git clone https://github.com/akku2525/phishguard.git
 cd phishguard
 pip install -r requirements.txt
 uvicorn app.main:app --reload
+
+---
+
+## ⚠️ Disclaimer
+
+This tool is strictly for educational and authorized security testing only.
+Do NOT use for illegal purposes.
